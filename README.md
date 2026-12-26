@@ -78,6 +78,7 @@ P4 = Port 3 Output (P2 is input) [P1 is matched termination]
 ---
 
 ## Conclusion
-![Uploading image.png…]()
+<img width="1536" height="816" alt="IMG-20261226-WA0040" src="https://github.com/user-attachments/assets/0f8cea34-6430-460d-8fd8-7a98c10d7d7f" />
+
 
 
