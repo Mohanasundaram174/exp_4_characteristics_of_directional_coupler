@@ -58,19 +58,15 @@ P4 = Port 3 Output (P2 is input) [P1 is matched termination]
 ---
 ## Calculation
 
-Instertion Loss (dB) = P1-P2
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/7dfa7d79-9660-43f1-b096-299ea621f5c6" />
 
-Coupling Factor (dB) = P1-P3
-
-Isolation (dB) = P1-P4
-
-Directivity (dB) = P3-P4
 
 ---
 
 ## Observation
 
-*(Include your own calculation relevant to the experiment.)*
+<img width="1600" height="1403" alt="image" src="https://github.com/user-attachments/assets/2cee1f05-f3a6-42d4-b9c1-964ee612dfd4" />
+
 
 
 ## Precautions
