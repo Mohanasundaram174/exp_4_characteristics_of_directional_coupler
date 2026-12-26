@@ -83,4 +83,5 @@ Directivity (dB) = P3-P4
 
 ## Conclusion
 
-*(Write your own.)*
+![Uploading image.png…]()
+
